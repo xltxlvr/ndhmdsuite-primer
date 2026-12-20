@@ -1,0 +1,28 @@
+# Releases에 첨부하는 파일은 커밋하지 않는다
+*.zip
+/ndhmdsuite-primer.pdf
+
+# 예제를 컴파일한 산출물
+examples/*.tex
+!examples/ch10-ex01-old.tex
+examples/*.pdf
+examples/*.html
+examples/*.typ
+examples/*.css
+examples/*.aux
+examples/*.log
+examples/*.toc
+examples/*.out
+examples/*.idx
+examples/*.ind
+examples/*.ilg
+examples/*.bbl
+examples/*.bcf
+examples/*.blg
+examples/*.run.xml
+examples/*.synctex.gz
+examples/*.nmdsync
+examples/.ndhmd/
+examples/_minted*/
+
+.DS_Store

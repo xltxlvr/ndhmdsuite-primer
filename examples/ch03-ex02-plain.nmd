@@ -1,0 +1,7 @@
+---
+class: oblivoir
+toplevel: section
+classoption: 11pt,a4paper
+preamble: |
+  \usepackage{graphicx}
+---

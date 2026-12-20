@@ -1,0 +1,11 @@
+---
+class: oblivoir
+toplevel: section
+classoption: 11pt
+preamble: |
+  \usepackage{graphicx}
+  \setkomainfont(Noto Serif CJK KR)(Noto Serif CJK KR Bold)(Noto Sans CJK KR Medium)
+  \setkosansfont(Noto Sans CJK KR)
+  \usepackage{fapapersize}
+  \usefapapersize{148mm,210mm,20mm,*,22mm,*}
+---

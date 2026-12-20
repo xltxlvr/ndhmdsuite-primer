@@ -1,0 +1,11 @@
+ndhmdSuite 첫걸음 — 라이선스 (Copyright (c) 2026 Nova de Hi)
+
+1. 책의 본문과 원고: CC BY-NC-ND 4.0
+   저작자를 밝히면 그대로 복사해 나눌 수 있습니다. 상업적 이용과 고친 것의 배포는 할 수 없습니다.
+   https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode
+
+2. examples/ 폴더의 예제 파일: CC0 1.0
+   https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+3. 조판에 쓴 aeadt.sty와 oblivoir 예제 문서에서 가져온 코드: LaTeX Project Public License (LPPL)
+   https://www.latex-project.org/lppl/
