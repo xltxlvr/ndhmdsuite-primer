@@ -27,7 +27,7 @@ ndhmd4tex ch02-ex01.md --pdfxe
 
 ## 기준으로 삼은 판
 
-ndhmdSuite 4.99 (2026년 12월)
+ndhmdSuite 4.103 (2026년 12월)
 
 ## 질문과 의견
 
