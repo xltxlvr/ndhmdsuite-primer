@@ -22,12 +22,13 @@ ndhmd4tex ch02-ex01.md --pdfxe
 ```
 
 6장 예제는 `--pdfxe` 대신 `--pdf`를, 예제 10-2는 `--pandoc --pdfxe`를 줍니다.
+11장 예제는 `--external`을 함께 줍니다(파이썬, 11-2는 gnuplot도 필요).
 `ch02-ex03-broken.md`와 `ch03-ex03-trap.md`는 **컴파일이 실패하도록 만든 예제**입니다.
 예제별 설명은 책의 부록 A에 있습니다.
 
 ## 기준으로 삼은 판
 
-ndhmdSuite 5.2 (2026년 12월). hwpx2ndhmd는 4.103(ndhmdWriter 0.20.4)부터 suite에 들어 있습니다.
+ndhmdSuite 5.6 (2026년 12월). hwpx2ndhmd는 4.103(ndhmdWriter 0.20.4)부터 suite에 들어 있습니다.
 
 ## 질문과 의견
 
