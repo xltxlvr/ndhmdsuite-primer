@@ -26,3 +26,4 @@ examples/.ndhmd/
 examples/_minted*/
 
 .DS_Store
+examples/_external/

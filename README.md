@@ -28,7 +28,7 @@ ndhmd4tex ch02-ex01.md --pdfxe
 
 ## 기준으로 삼은 판
 
-ndhmdSuite 5.10 (2027년 1월). hwpx2ndhmd는 4.103(ndhmdWriter 0.20.4)부터 suite에 들어 있습니다.
+ndhmdSuite 5.14 (2027년 1월). hwpx2ndhmd는 4.103(ndhmdWriter 0.20.4)부터 suite에 들어 있습니다.
 
 ## 질문과 의견
 
